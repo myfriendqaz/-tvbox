@@ -66,3 +66,5 @@ live.metshop.top
 114.254.36.150
 bp-resource-dfl.bestv.cn
 zjtv-wshls.homecdn.com
+198.204.228.26
+sagrad.org
