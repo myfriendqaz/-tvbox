@@ -83,3 +83,7 @@ srs.iyb983.cn
 112.27.5.218
 42.94.209.175
 qmmqvzoz.live.sxmty.com
+tv.cloudcdn.me
+219.147.245.238
+222.134.245.16
+epg.pw
