@@ -53,3 +53,10 @@ bp-resource-dfl.bestv.cn
 117.146.74.202
 182.91.124.224
 122.136.195.178
+stream10.jlntv.cn
+ali-vl.cztv.com
+45.192.97.170
+hzcm-live.media.hugd.com
+live.zzyxxw.com
+107.150.60.122
+ysift55.xyz
