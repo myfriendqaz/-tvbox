@@ -67,3 +67,4 @@ zjtv-wshls.homecdn.com
 cm-wshls.homecdn.com
 tencentplay.gztv.com
 120.211.62.180
+live.metshop.top
