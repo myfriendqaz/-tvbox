@@ -45,3 +45,4 @@ shangyan-livod-cdn.cmsrict.com
 107.150.60.122
 live.metshop.top
 epg.pw
+live.wjyanghu.com
