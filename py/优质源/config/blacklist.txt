@@ -61,3 +61,4 @@ jwcdnqx.hebyun.com.cn
 m3u8channel.ganzitv.com
 epg.pw
 114.254.95.167
+ali-m-l.cztv.com
