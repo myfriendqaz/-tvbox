@@ -57,3 +57,7 @@ zjtv-wshls.homecdn.com
 182.150.115.21
 jwcdnqx.hebyun.com.cn
 113.90.154.189
+139.213.240.6
+m3u8channel.ganzitv.com
+epg.pw
+114.254.95.167
