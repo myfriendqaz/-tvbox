@@ -62,3 +62,6 @@ m3u8channel.ganzitv.com
 epg.pw
 114.254.95.167
 ali-m-l.cztv.com
+stream.sun0769.com
+110.80.17.38
+vip1.xinketongxun.fun
