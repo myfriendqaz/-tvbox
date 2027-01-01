@@ -29,3 +29,6 @@ l.cztvcloud.com
 tvfile.jjrm.org.cn
 3gvod.zjgonline.com.cn
 ali-vl.cztv.com
+zjtv-wshls.homecdn.com
+ali-m-l.cztv.com
+124.228.160.201
