@@ -32,3 +32,5 @@ ali-vl.cztv.com
 zjtv-wshls.homecdn.com
 ali-m-l.cztv.com
 124.228.160.201
+107.150.60.122
+epg.pw
